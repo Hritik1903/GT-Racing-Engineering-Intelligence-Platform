@@ -1,0 +1,31 @@
+# --- secrets: never commit API keys ---
+.env
+*.key
+
+# --- GREIP runtime data (lives in ~/GREIP by default, but ignore any local copy) ---
+GREIP/
+greip_data/
+*.db
+*.pkl
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- PyInstaller build output ---
+build/
+dist/
+*.spec.bak
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

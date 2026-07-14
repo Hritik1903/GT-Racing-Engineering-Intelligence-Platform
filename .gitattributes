@@ -1,0 +1,16 @@
+# Normalise line endings across OSes
+* text=auto eol=lf
+
+# Windows scripts must keep CRLF or cmd.exe mis-parses them
+*.bat text eol=crlf
+
+# Treat these as binary (no diff/merge, no eol munging)
+*.png binary
+*.pkl binary
+*.db binary
+*.xlsx binary
+*.pds binary
+
+# Language stats: keep notebooks/data from skewing the repo's language bar
+*.ipynb linguist-documentation
+sample_data/* linguist-vendored
